@@ -1,9 +1,14 @@
 # Virtual environment
 venv/
+.venv/
+env/
 
 # Python cache
 __pycache__/
 *.py[cod]
+*.egg-info/
+dist/
+build/
 
 # Raw report JSON (optional—if you don’t want huge files in Git)
 raw_reports/
